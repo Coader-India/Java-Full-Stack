@@ -1,0 +1,18 @@
+import java.util.*;
+public class EX7
+{
+	public static void main(String[] args)
+	{
+		try
+		{
+			System.out.println("Hello");
+			System.out.println(10/0);
+			System.out.println("Guys");
+		}
+		catch(NullPointerException e)
+		{
+			System.out.println("Hii");
+		}
+		System.out.println("Good Morning");
+	}
+}
